@@ -14,7 +14,8 @@ A beautiful, responsive BMI (Body Mass Index) calculator built with Flutter that
  
  A beautiful and simple Body Mass Index (BMI) Calculator built with Flutter. This app helps users quickly calculate their BMI and understand their health status based on their height and weight.
  
- ![BMI Calculator Screenshot](BMI%20Video.mp4)
+ <img width="413" height="685" alt="image" src="https://github.com/user-attachments/assets/80509614-31c8-40e8-b659-aa07998f3313" />
+
  
  ## 🚀 Features
  
